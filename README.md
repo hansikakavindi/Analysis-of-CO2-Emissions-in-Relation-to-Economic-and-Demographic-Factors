@@ -9,7 +9,7 @@ The project analyzes the relationship between CO2 emissions, GDP, and
 population across multiple countries.
 
 ## Author
-- **Name:**Hansika Kavindi
+- **Name:** Hansika Kavindi
 - **Registration Number:** 25000363
 - **Academic Year:** 2025/26
 
